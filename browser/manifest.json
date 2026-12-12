@@ -1,0 +1,7 @@
+{
+  "manifest_version":3,"name":"CodeClarity — Learn While You Debug","version":"0.1.0",
+  "description":"Local code diagnostics, plain-English explanations and reviewed fixes for browser editors.",
+  "permissions":["activeTab","scripting"],
+  "background":{"service_worker":"background.js"},
+  "action":{"default_title":"Open CodeClarity"}
+}
